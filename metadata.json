@@ -1,0 +1,6 @@
+{
+  "name": "PulseVault PHRMS",
+  "description": "Secure Patient Health Record Management System featuring live role-based access, emergency break-glass governance, drug-allergy safety checks, an encrypted lab vault, immutable audit trail, and an embedded clinical AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
